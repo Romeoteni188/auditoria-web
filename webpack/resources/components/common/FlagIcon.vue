@@ -1,1 +1,0 @@
-export * from "-!../../../../node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!../../../../node_modules/vue-loader/lib/index.js??vue-loader-options!./FlagIcon.vue?vue&type=template&id=541be5ce&scoped=true&"

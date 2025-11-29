@@ -1,1 +1,0 @@
-export * from "-!../../../../node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!../../../../node_modules/vue-loader/lib/index.js??vue-loader-options!./ToolbarLanguage.vue?vue&type=template&id=e6445d78&"
